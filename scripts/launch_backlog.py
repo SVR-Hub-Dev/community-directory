@@ -6,6 +6,7 @@ No GitHub calls or account changes are made. Python standard library only.
 
 import argparse
 import csv
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,17 +50,34 @@ def load_tasks():
 
 
 def render_checklist(tasks):
+    mapping = ROOT / "planning/github-task-map.json"
+    project = json.loads(mapping.read_text()).get("project") if mapping.exists() else None
+    if project and project.get("setup_complete"):
+        source_note = (
+            "Dated setup baseline: 27 November 2026. Current task status, assignees, and dates "
+            f"are maintained in the [GitHub launch Project]({project['url']}). "
+            "The checkboxes below preserve the initial backlog; they are not a live status mirror. "
+            "Generate this baseline from [the CSV](launch-backlog.csv) with "
+            "`python3 scripts/launch_backlog.py --write-checklist`."
+        )
+    else:
+        source_note = (
+            "Generated from [the launch backlog](launch-backlog.csv). Update that CSV, then run "
+            "`python3 scripts/launch_backlog.py --write-checklist` from the repository root."
+        )
     lines = [
         "# Community Directory Go Live Checklist", "",
-        "Generated from [the launch backlog](launch-backlog.csv). Update that CSV, then run "
-        "`python3 scripts/launch_backlog.py --write-checklist` from the repository root.", "",
+        source_note, "",
         "Owner roles are not named appointments. Check a task only when its acceptance "
         "criteria and required evidence are met; an unchecked task is not an approval.", "",
     ]
     for task in tasks:
         checked = "x" if task["status"] == "done" else " "
+        title = f"{task['task_id']} {task['title']}"
+        if task["issue_url"]:
+            title = f"[{title}]({task['issue_url']})"
         lines.extend([
-            f"- [{checked}] **{task['task_id']} {task['title']}**",
+            f"- [{checked}] **{title}**",
             f"  - Owner: {task['owner_role']}. Status: `{task['status']}`. "
             f"Prerequisites: {task['depends_on'] or 'none'}.",
             f"  - Complete when: {task['acceptance_criteria']}",

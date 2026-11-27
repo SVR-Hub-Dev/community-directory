@@ -1,8 +1,29 @@
 # GitHub Project Setup
 
-Status: prepared locally; no remote repository, issues, Project, branch protections, or memberships have been configured by this work. The workspace's `.git` metadata does not identify a repository. The repository destination is pending user input.
+Status: repository connection, 16 launch issues, and private Project configured and verified on 27 November 2026.
 
-## Setup sequence
+## Actual configuration
+
+| Item | Record |
+| --- | --- |
+| Repository | [SVR-Hub-Dev/community-directory](https://github.com/SVR-Hub-Dev/community-directory), public |
+| Project | [Community Directory Launch](https://github.com/users/SVR-Hub-Dev/projects/1), private |
+| Board view | [Launch board](https://github.com/users/SVR-Hub-Dev/projects/1/views/2) |
+| Issues | LIVE-001 through LIVE-016 map to [issues 1 through 16](https://github.com/SVR-Hub-Dev/community-directory/issues) |
+| Status options | Todo, In Progress, Done, Blocked, In review |
+| Task metadata | Task ID, Stage, Owner role, Assignees, Due date, Dependencies, Acceptance role, Evidence reference |
+| Views | Launch board, All launch tasks, Authority, Build, Data, Trial, Release; the default view is also retained |
+| Initial task state | All Todo; no named assignees, due dates, or completed evidence references |
+| Mapping | [github-task-map.json](github-task-map.json) records exact issue, Project, view, and field IDs |
+| Status authority | The live Project; the CSV and generated checklist are the dated setup baseline |
+
+The generic task issues are public; the Project's configuration and future operational metadata are private. Neither is a store for completed consent evidence, legal advice, or confidential records. Private Project access does not make its linked public issues private.
+
+Verification read the Project back through GitHub and checked item count, open issue state, task IDs, owner/acceptance roles, stages, prerequisite references, status, blank assignee/date/evidence fields, repository link, view layouts and stage filters, and private visibility. An unauthenticated request to the Project URL returned HTTP 404. Other collaborators' access has not been granted or verified; add appointed people through an authorised access decision.
+
+The administrator CLI was used after the GitHub connector returned an integration permission error. The user authorised the missing Projects scope. Branch protections, active CODEOWNERS, software/documentation licensing, named role appointments, and provider accounts remain outstanding in the launch backlog.
+
+## Reproduction and future setup sequence
 
 1. Identify the actual owner/repository and operator-controlled administration arrangements. Complete the [repository publication review](../docs/guides/hosting-and-backups.md) and [licensing decision](../LICENSING.md) before making its contents public. Do not publish the raw source files in this workspace.
 2. Push the reviewed documentation to that repository using a usable checkout. Configure actual maintainers and required pull request review. Adapt `.github/CODEOWNERS.example` into an active ownership file only after verifying the named users or teams exist and have appropriate access.
@@ -20,4 +41,4 @@ Status: prepared locally; no remote repository, issues, Project, branch protecti
 - [GitHub Projects and custom fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
 - [Required reviews and branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 
-These instructions describe configuration still to perform. Repository code review is separate from committee, personal permission, and edition sign-off.
+The sequence above is reusable setup guidance. The actual configuration table records which parts have been performed here; the remaining work stays in the launch issues. Repository code review is separate from committee, personal permission, and edition sign-off.

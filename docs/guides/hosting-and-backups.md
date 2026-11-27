@@ -27,4 +27,4 @@ Rehearse recovery before launch and at least quarterly under the initial policy.
 - Configure branch review requirements with actual maintainers after the repository is identified. Do not treat an example ownership file as enforced policy.
 - Establish a private correction/security reporting channel. Do not direct private reports into public issues.
 
-The current workspace has an empty read-only `.git` directory, so tracked files, history, remotes, and GitHub settings cannot be verified here. Complete those checks in the actual repository before publication.
+The repository was initialised and the documentation foundation pushed on 27 November 2026. The raw workbook and sample PDF are ignored and absent from the tracked file list. Continue the publication review for each change; this check does not establish that future commits or remote artifacts are free of private data. See the [setup record](../../planning/github-project-setup.md) for the actual GitHub configuration and remaining work.

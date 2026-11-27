@@ -19,16 +19,16 @@ Implement the agreed documentation structure for the community directory: one re
 ## Implementation sequence
 
 1. [x] Record this plan before changing existing documents.
-2. [ ] Inventory source plans and identify conflicts or misleading assumptions.
-3. [ ] Add the repository entry point, documentation index, overview, and decision record.
-4. [ ] Establish one canonical governance draft and archive superseded planning documents with redirects.
-5. [ ] Add role-specific editor, publisher, hosting, correction, and approval procedures.
-6. [ ] Add blank verification, permission, approval-register, and edition-signoff templates.
-7. [ ] Add a replicable adoption guide and adoption checklist.
-8. [ ] Create an ordered launch backlog and GitHub issue and pull request templates.
-9. [ ] Add source-data exclusions and document a repository publication review.
-10. [ ] Validate local links, backlog dependencies, template structure, and document consistency.
-11. [ ] Record the results, unresolved decisions, and external setup work here.
+2. [x] Inventory source plans and identify conflicts or misleading assumptions.
+3. [x] Add the repository entry point, documentation index, overview, and decision record.
+4. [x] Establish one canonical governance draft and archive superseded planning documents with redirects.
+5. [x] Add role-specific editor, publisher, hosting, correction, and approval procedures.
+6. [x] Add blank verification, permission, approval-register, and edition-signoff templates.
+7. [x] Add a replicable adoption guide and adoption checklist.
+8. [x] Create an ordered launch backlog and GitHub issue and pull request templates.
+9. [x] Add source-data exclusions and document a repository publication review.
+10. [x] Validate local links, backlog dependencies, template structure, and document consistency.
+11. [x] Record the results, unresolved decisions, and external setup work here.
 
 ## Completion criteria
 
@@ -41,9 +41,28 @@ Implement the agreed documentation structure for the community directory: one re
 
 ## Progress and handoff
 
-Status: implementation in progress.
+Status: documentation foundation and GitHub launch tracking setup complete, verified 27 November 2026. Organisational launch work remains outstanding.
 
-GitHub setup: no repository identity has yet been established in this workspace. The local `.git` directory has no visible repository metadata. Prepare reviewable files and the backlog before any external setup. A GitHub Project or issue publication is not complete until it exists and has been verified.
+Repository: [SVR-Hub-Dev/community-directory](https://github.com/SVR-Hub-Dev/community-directory). The user initialised Git and pushed the documentation foundation on `main` as commit `4976633`. The supplied XLSX and sample PDF are ignored and absent from the tracked file list.
+
+Launch issues LIVE-001 through LIVE-016 have been created as [issues 1 through 16](https://github.com/SVR-Hub-Dev/community-directory/issues), with prerequisites, owner roles, acceptance criteria, and evidence requirements. The exact mapping is recorded in [github-task-map.json](github-task-map.json). No launch task or organisational approval has been marked complete by this documentation work.
+
+The private [Community Directory Launch board](https://github.com/users/SVR-Hub-Dev/projects/1/views/2) is linked to the repository and contains all 16 issues. It has Status, Task ID, Stage, Owner role, Assignees, Due date, Dependencies, Acceptance role, and Evidence reference fields, with board, complete-table, and five stage views. All tasks start in Todo; named assignments, dates, and evidence references are deliberately unset. The board is the current status authority; the CSV and generated checklist are the dated initial baseline.
+
+The user authorised the CLI's Projects scope. The GitHub connector could not write issues, so the authenticated administrator CLI performed the requested setup. Read-back verification confirmed 16 open issues in the Project, correct metadata and dependencies, required layouts and stage filters, private visibility, repository linkage, and an anonymous HTTP 404 for the Project URL. No private operational evidence was uploaded.
+
+Verification completed: current relative document links; five archived source SHA256 checksums; blank CSV template structure; 16 unique ordered tasks with valid dependencies; generated checklist and issue-body consistency; Python syntax; and exclusion of the raw XLSX/PDF from tracked files. Historical source drafts remain unchanged.
+
+## GitHub follow-up completion
+
+- [x] Confirm the repository destination and usable local Git connection.
+- [x] Search for existing LIVE tasks before issue creation; no duplicates were found.
+- [x] Create and read back issues LIVE-001 through LIVE-016, preserving dependencies and acceptance requirements.
+- [x] Create a private Project, link the repository, and populate fields and views.
+- [x] Record issue and Project mappings and hand current task status over to GitHub.
+- [x] Verify private visibility and blank private-evidence fields.
+
+Branch protection, active CODEOWNERS, named role appointments, licences, hosting, and private backups have not been configured by this follow-up. They remain part of the launch issues; issue LIVE-005 is not complete merely because its repository and board portions exist.
 
 Private records: document the structure and responsibilities, but do not create a private folder inside the public repository or populate approval records with real people or evidence.
 

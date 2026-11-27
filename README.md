@@ -8,6 +8,8 @@ A proposed open-source SvelteKit application for maintaining community informati
 
 - [Handbook and document status](docs/README.md)
 - [Recorded implementation plan and progress](planning/IMPLEMENTATION_PLAN.md)
+- [Live launch Project](https://github.com/users/SVR-Hub-Dev/projects/1) (private; authorised account required)
+- [Launch issues](https://github.com/SVR-Hub-Dev/community-directory/issues)
 - [Roadmap and task ownership](planning/roadmap.md)
 - [Launch checklist](planning/go-live-checklist.md)
 - [Canonical data governance draft](docs/governance/data-governance.md)
@@ -22,6 +24,6 @@ See [repository publication checks](docs/guides/hosting-and-backups.md) before m
 
 ## Working on the project
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Start with a task in the [local launch backlog](planning/launch-backlog.csv). Each task has a stable ID, dependencies, an owner role, acceptance criteria, and an evidence requirement. Named appointments and dates remain to be assigned.
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Start with a task in the [launch issues](https://github.com/SVR-Hub-Dev/community-directory/issues) and use the private launch Project for current status. Each task has a stable ID, dependencies, an owner role, acceptance criteria, and an evidence requirement. The [CSV backlog](planning/launch-backlog.csv) is the dated initial baseline, with issue URLs. Named appointments and dates remain to be assigned.
 
 There is currently no application installation command. The planned stack is SvelteKit, TypeScript, Supabase, Netlify, and a separate PDF publishing process; the [overview](docs/overview.md) describes the proposed components.

@@ -1,0 +1,177 @@
+{
+  "repository": "SVR-Hub-Dev/community-directory",
+  "configured_date": "2026-11-27",
+  "project": {
+    "number": 1,
+    "id": "PVT_kwHODwt9Uc4Btaxy",
+    "url": "https://github.com/users/SVR-Hub-Dev/projects/1",
+    "title": "Community Directory Launch",
+    "visibility": "private",
+    "setup_complete": true,
+    "views": {
+      "View 1": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMv_6Y",
+        "number": 1,
+        "name": "View 1",
+        "layout": "TABLE_LAYOUT",
+        "filter": null
+      },
+      "Launch board": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAY",
+        "number": 2,
+        "name": "Launch board",
+        "layout": "BOARD_LAYOUT",
+        "filter": null
+      },
+      "All launch tasks": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAc",
+        "number": 3,
+        "name": "All launch tasks",
+        "layout": "TABLE_LAYOUT",
+        "filter": null
+      },
+      "Authority": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAg",
+        "number": 4,
+        "name": "Authority",
+        "layout": "TABLE_LAYOUT",
+        "filter": "Stage:Authority"
+      },
+      "Build": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAk",
+        "number": 5,
+        "name": "Build",
+        "layout": "TABLE_LAYOUT",
+        "filter": "Stage:Build"
+      },
+      "Data": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAs",
+        "number": 6,
+        "name": "Data",
+        "layout": "TABLE_LAYOUT",
+        "filter": "Stage:Data"
+      },
+      "Trial": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAAw",
+        "number": 7,
+        "name": "Trial",
+        "layout": "TABLE_LAYOUT",
+        "filter": "Stage:Trial"
+      },
+      "Release": {
+        "id": "PVTV_lAHODwt9Uc4BtaxyzgMwAA0",
+        "number": 8,
+        "name": "Release",
+        "layout": "TABLE_LAYOUT",
+        "filter": "Stage:Release"
+      }
+    },
+    "field_ids": {
+      "Title": "PVTF_lAHODwt9Uc4BtaxyzhrkW40",
+      "Assignees": "PVTF_lAHODwt9Uc4BtaxyzhrkW44",
+      "Status": "PVTSSF_lAHODwt9Uc4BtaxyzhrkW5A",
+      "Labels": "PVTF_lAHODwt9Uc4BtaxyzhrkW5I",
+      "Linked pull requests": "PVTF_lAHODwt9Uc4BtaxyzhrkW5M",
+      "Milestone": "PVTF_lAHODwt9Uc4BtaxyzhrkW5U",
+      "Repository": "PVTF_lAHODwt9Uc4BtaxyzhrkW5c",
+      "Reviewers": "PVTF_lAHODwt9Uc4BtaxyzhrkW5s",
+      "Parent issue": "PVTF_lAHODwt9Uc4BtaxyzhrkW50",
+      "Sub-issues progress": "PVTF_lAHODwt9Uc4BtaxyzhrkW54",
+      "Created": "PVTF_lAHODwt9Uc4BtaxyzhrkW6A",
+      "Updated": "PVTF_lAHODwt9Uc4BtaxyzhrkW6I",
+      "Closed": "PVTF_lAHODwt9Uc4BtaxyzhrkW6Q",
+      "Task ID": "PVTF_lAHODwt9Uc4BtaxyzhrkW7c",
+      "Owner role": "PVTF_lAHODwt9Uc4BtaxyzhrkW7g",
+      "Due date": "PVTF_lAHODwt9Uc4BtaxyzhrkW7k",
+      "Dependencies": "PVTF_lAHODwt9Uc4BtaxyzhrkW7o",
+      "Acceptance role": "PVTF_lAHODwt9Uc4BtaxyzhrkW7s",
+      "Evidence reference": "PVTF_lAHODwt9Uc4BtaxyzhrkW8o",
+      "Stage": "PVTSSF_lAHODwt9Uc4BtaxyzhrkW9s"
+    },
+    "verified_date": "2026-11-27",
+    "anonymous_http_status": "404",
+    "board_url": "https://github.com/users/SVR-Hub-Dev/projects/1/views/2"
+  },
+  "tasks": {
+    "LIVE-001": {
+      "number": 1,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/1",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8J4"
+    },
+    "LIVE-002": {
+      "number": 2,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/2",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8OU"
+    },
+    "LIVE-003": {
+      "number": 3,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/3",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8TM"
+    },
+    "LIVE-004": {
+      "number": 4,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/4",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8XA"
+    },
+    "LIVE-005": {
+      "number": 5,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/5",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8aM"
+    },
+    "LIVE-006": {
+      "number": 6,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/6",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8dQ"
+    },
+    "LIVE-007": {
+      "number": 7,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/7",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8iI"
+    },
+    "LIVE-008": {
+      "number": 8,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/8",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8mo"
+    },
+    "LIVE-009": {
+      "number": 9,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/9",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8qs"
+    },
+    "LIVE-010": {
+      "number": 10,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/10",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8vQ"
+    },
+    "LIVE-011": {
+      "number": 11,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/11",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS8zY"
+    },
+    "LIVE-012": {
+      "number": 12,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/12",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS83s"
+    },
+    "LIVE-013": {
+      "number": 13,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/13",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS89w"
+    },
+    "LIVE-014": {
+      "number": 14,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/14",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS9B8"
+    },
+    "LIVE-015": {
+      "number": 15,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/15",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS9G4"
+    },
+    "LIVE-016": {
+      "number": 16,
+      "url": "https://github.com/SVR-Hub-Dev/community-directory/issues/16",
+      "project_item_id": "PVTI_lAHODwt9Uc4BtaxyzhMS9Lo"
+    }
+  }
+}

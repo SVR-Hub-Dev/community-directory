@@ -1,6 +1,6 @@
 # Community Directory Handbook
 
-This handbook is the reusable source of truth for the application design and operating process. The [implementation plan](../planning/IMPLEMENTATION_PLAN.md) records the current documentation work; the [launch backlog](../planning/launch-backlog.csv) records work still needed before operation.
+This handbook is the reusable source of truth for the application design and operating process. The [implementation plan](../planning/IMPLEMENTATION_PLAN.md) records the completed documentation work. The [private GitHub launch Project](https://github.com/users/SVR-Hub-Dev/projects/1) and [public launch issues](https://github.com/SVR-Hub-Dev/community-directory/issues) track work still needed before operation; the [CSV backlog](../planning/launch-backlog.csv) preserves its dated setup baseline.
 
 ## Current documents
 
