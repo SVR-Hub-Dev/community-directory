@@ -1,0 +1,37 @@
+# Private source material supplied for the proof of concept
+*.xlsx
+*.xls
+/1011_Tumbarumba_Region_Upper_Murray_Community_Directory_A5_Sample.pdf
+
+# Operational records and generated data must live outside the repository
+private/
+private-records/
+evidence/
+backups/
+exports/
+data/live/
+data/staging/
+*.dump
+*.sql.gz
+*.backup
+*.log
+
+# Credentials; only blank examples may be committed
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Future application and documentation build output
+node_modules/
+.svelte-kit/
+build/
+dist/
+coverage/
+.netlify/
+playwright-report/
+test-results/
+__pycache__/
+.DS_Store

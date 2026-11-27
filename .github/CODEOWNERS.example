@@ -1,0 +1,7 @@
+# This example does not enforce reviews. Do not rename it until real
+# maintainers/teams have been appointed and have access to the repository.
+# Replace the placeholder team names and configure required code-owner reviews.
+# *                 @YOUR-ORG/maintainers
+# /docs/governance/  @YOUR-ORG/governance-reviewers
+# /docs/templates/   @YOUR-ORG/governance-reviewers
+# /.github/          @YOUR-ORG/maintainers

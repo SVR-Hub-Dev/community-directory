@@ -1,0 +1,1 @@
+approval_id,operator_id,event_type,subject_type,subject_id,subject_revision,subject_sha256,policy_id,policy_version,fields,channels,approver_identity,approver_role,delegation_ref,decision,conditions,decision_at,recorded_by,recorded_at,evidence_refs,independent_review_refs,related_approval_id,review_due,withdrawal_reason
