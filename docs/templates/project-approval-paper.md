@@ -13,6 +13,8 @@ Snowy Valleys Resilience Hub Incorporated
 
 **Circulation instruction:** This is a reusable blank draft. Copy it into Hub-controlled private records before adding nominees, internal financial information, or meeting decisions. Complete the marked fields, confirm nominees accept, and circulate through the Hub's normal committee process. Retain the exact version considered.
 
+**SVR Hub's committee paper:** SVR Hub does not circulate this template. Its committee considers SVRH-CMP-001, *Community directory project and governance*, which is kept in the Hub's document register and replaces PAPER-001 for the Hub. Its current status is in [Committee dependencies](../governance/committee-dependencies.md). Other organisations can still adapt this template for their own committee.
+
 ## Decision requested
 
 Approve staged development of the Community Directory as a Hub project, agree the initial scope and resources, and appoint the people responsible for data stewardship, publication, and technical administration. The first milestone is a private demonstration of spreadsheet reconciliation and A5 PDF production, supported by work to establish lawful data handling arrangements.
