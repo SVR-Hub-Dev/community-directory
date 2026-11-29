@@ -4,6 +4,7 @@ Copy these templates into the operator's approved private records system before 
 
 | Template | Use |
 | --- | --- |
+| [Project approval paper](project-approval-paper.md) | Committee paper and proposed resolution for LIVE-001, with blank appointments and resource decisions |
 | [Adoption checklist](adoption-checklist.md) | Establish a new operator and record local decisions |
 | [Field inventory](field-inventory.csv) | Document purpose, classification, channels, basis, and retention before collection |
 | [Verification record](verification-record.md) | Record sources and decisions for specified fields and revision |
